@@ -2,4 +2,5 @@
 
 ### types
 there are currently 3 types:
-float / number (defined as [number]f) (example: `0f` would be 0)
+
+**float / number** (defined as [number]f) (example: `0f` would be 0)
