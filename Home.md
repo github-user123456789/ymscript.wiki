@@ -17,8 +17,7 @@ there are currently 3 types:
 ### functions
 defining functions works differently from regular lua
 here is an example:
-`
-function example(param) {
 
-}
-`
+`function example(param) {`
+
+`}`
