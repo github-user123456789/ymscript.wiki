@@ -1,6 +1,6 @@
-# hello welcome to the ym script wiki i will teach you tips and tricks
+# hello welcome to the ymscript wiki i will teach you tips and tricks
 
-### types
+## types
 there are currently 3 types:
 
 **float / number**
@@ -14,7 +14,7 @@ there are currently 3 types:
 **bool**
  - written as `true` or `false`
 
-### functions
+## functions
 defining functions works differently from regular lua
 here is an example:
 
