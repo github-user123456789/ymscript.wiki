@@ -23,6 +23,10 @@ function example(param) {
 
 }
 ```
+calling a function works like regular lua:
+```
+example("yo")
+```
 
 ## using functions from the lua environment
 even though functions are written differently in ymscript, you can still use lua functions with the `fromenv` instruction
