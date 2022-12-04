@@ -3,4 +3,13 @@
 ### types
 there are currently 3 types:
 
-**float / number** (defined as [number]f) (example: `0f` would be 0)
+**float / number**
+ - written as `[number]f`
+ (example: `0f` would be 0)
+
+**string**
+ - written as `"text"`, `'text'`, `[[text]]` or `[==[text]==]`
+ (example: "Hello World!")
+
+**bool**
+ - written as `true` or `false`
