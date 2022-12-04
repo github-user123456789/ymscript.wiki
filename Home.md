@@ -9,7 +9,14 @@ there are currently 3 types:
 
 **string**
  - written as `"text"`, `'text'`, `[[text]]` or `[==[text]==]`
- (example: "Hello World!")
+ (example: `"Hello World!"`)
 
 **bool**
  - written as `true` or `false`
+
+### functions
+defining functions works differently from regular lua
+here is an example:
+`function example(param) {
+
+}`
