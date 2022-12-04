@@ -34,3 +34,4 @@ here is an example of it being used:
 ```
 fromenv print("Hello world!")
 ```
+# i hope you enjoyed the tricks and learnt some tips
